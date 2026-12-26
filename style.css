@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1ea;
+    color: #10292b;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  nav {
+    background: #10292b;
+    padding: 15px;
+  }
+  
+  nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    display: inline-block;
+  }
+  
+  img {
+    max-width: 100%;
+  }
+  
+  button {
+    background: #e0a458;
+    border: none;
+    padding: 10px 20px;
+  }
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  footer {
+    background: #10292b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+  }
+  h1 {
+    color: #10381d;
+    text-align: center;
+  }
+  
+  img {
+    border-radius: 15px;
+  }
+  
+  img:hover {
+    transform: scale(1.03);
+  }
+  
+  nav a:hover {
+    color: #e0a458;
+  }
+  
+  figure {
+    display: inline-block;
+  }
+body {
+    background-image: linear-gradient(rgba(244, 241, 234, 0.8), rgba(244, 241, 234, 0.8)), url("images/baskochi.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  footer {
+    background: #15131f;
+    text-align: left;
+    padding: 30px;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 20px 0;
+  }
+  
+  .footer-links a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  footer hr {
+    border-color: #444;
+  }
